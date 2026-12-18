@@ -2,8 +2,8 @@
 Changelog
 =========
 
-Unreleased
-----------
+1.14.0 (2026-12-18)
+-------------------
 
 * Update to sql-fingerprint 1.12.0 (`changelog <https://github.com/adamchainz/sql-fingerprint/blob/main/CHANGELOG.rst>`__).
 
